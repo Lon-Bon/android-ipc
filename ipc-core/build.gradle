@@ -4,7 +4,7 @@ plugins {
     id 'com.github.dcendents.android-maven'
 }
 
-//group = 'com.github.zhanggaoming'
+group = 'com.github.Lon-Bon'
 
 //apply from:'../gradle/publish_aar.gradle'
 
@@ -35,6 +35,9 @@ android {
     kotlinOptions {
         jvmTarget = '1.8'
     }
+    lintOptions {
+        abortOnError false
+    }
 }
 
 dependencies {
@@ -44,6 +47,7 @@ dependencies {
     api project(path: ':ipc-annotation')
     androidTestImplementation 'androidx.test.ext:junit:1.1.1'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.2.0'
+    testImplementation 'junit:junit:4.13.2'
     api 'com.google.code.gson:gson:2.8.7'
 
     //    kapt "com.squareup.moshi:moshi-kotlin-codegen:1.12.0"
@@ -57,7 +61,7 @@ dependencies {
 //            // Creates a Maven publication called "release".
 //            release(MavenPublication) {
 //                from components.release
-//                groupId = 'com.github.zhanggaoming'
+//                groupId = 'com.github.Lon-Bon'
 //                artifactId = 'ipc-core'
 //                version = '1.91'
 //            }

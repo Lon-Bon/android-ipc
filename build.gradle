@@ -5,7 +5,6 @@ buildscript {
         google()
         maven { url 'https://maven.aliyun.com/repository/public' }
         maven { url 'https://maven.aliyun.com/repository/google' }
-        jcenter()
         mavenCentral()
         maven { url 'https://www.jitpack.io' }
     }
@@ -23,7 +22,6 @@ allprojects {
         google()
         maven { url 'https://maven.aliyun.com/repository/public' }
         maven { url 'https://maven.aliyun.com/repository/google' }
-        jcenter()
         mavenCentral()
         maven { url 'https://www.jitpack.io' }
     }

@@ -6,7 +6,7 @@ plugins {
 
 //apply from:'../gradle/publish_jar.gradle'
 
-//group 'com.github.zhanggaoming'
+group = 'com.github.Lon-Bon'
 
 
 java {

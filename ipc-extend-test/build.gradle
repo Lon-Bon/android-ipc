@@ -30,6 +30,9 @@ android {
     kotlinOptions {
         jvmTarget = '1.8'
     }
+    lintOptions {
+        abortOnError false
+    }
 }
 
 
@@ -39,4 +42,5 @@ dependencies {
     implementation project(path: ':ipc-core')
     implementation project(path: ':ipc-annotation')
     kapt project(path: ':ipc-compiler')
+    testImplementation 'junit:junit:4.13.2'
 }

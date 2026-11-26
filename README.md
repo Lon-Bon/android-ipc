@@ -23,7 +23,7 @@ allprojects {
 
 ```groovy
 dependencies {
-	implementation 'com.github.zhanggaoming.android-ipc:ipc-core:3.1.1'
+	implementation 'com.github.Lon-Bon.android-ipc:ipc-core:4.0.0'
 }
 ```
 
@@ -209,7 +209,7 @@ applay plugin:'kotlin-kapt'
 
 dependencies {
 	...
-    kapt 'com.github.zhanggaoming.android-ipc:ipc-compiler:3.1.1'
+    kapt 'com.github.Lon-Bon.android-ipc:ipc-compiler:4.0.0'
 }
 
 ```
@@ -322,5 +322,5 @@ class CommonActivity : AppCompatActivity() {
 
 想要详细了解如何使用请参考demo：
 
-https://github.com/zhanggaoming/android-ipc/tree/master/ipc-app-test
+https://github.com/Lon-Bon/android-ipc/tree/master/ipc-app-test
 
