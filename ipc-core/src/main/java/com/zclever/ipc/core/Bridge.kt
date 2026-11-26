@@ -5,7 +5,9 @@ import android.os.Process
 
 const val REQUEST_TYPE_CREATE = 1
 const val REQUEST_TYPE_INVOKE = 2
-const val BINDER_MAX_TRANSFORM_PARCEL_SIZE = 1_000_000 //定义最大Parcel传输的size，理论是1M-8k，这里需要写小一点,本身传输出去的结构体其他数据要占用一些
+// 原值 1_000_000：Binder 单次事务理论上限约 1M-8k，但接收进程的 1MB 缓冲区会碎片化，
+// 现场仅 50 多万字节就分配失败并抛 TransactionTooLargeException，故下调到 128KB 走共享内存
+const val BINDER_MAX_TRANSFORM_PARCEL_SIZE = 128 * 1024
 
 /**
  * 请求对象

@@ -137,6 +137,7 @@ internal class ServiceInvocationHandler(
             )
 
             var responseObj = GsonInstance.fromJson<Response>(responseStr)
+                ?: throw IllegalStateException("ipc invoke failed: response is null, shared memory request")
 
             if (responseObj.dataStr.isNullOrEmpty()) {
                 Response(
@@ -161,6 +162,8 @@ internal class ServiceInvocationHandler(
                     requestBaseJson,
                     requestParamJson
                 )
+            ) ?: throw IllegalStateException(
+                "ipc invoke failed: response is null, requestBase=$requestBaseJson"
             )
 
             if (responseObj.dataByteSize > 0) {
